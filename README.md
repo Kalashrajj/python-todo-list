@@ -60,6 +60,23 @@ cd python-todo-list
 python "project1(To-Do list management).py"
 ```
 
+## 📸 Application Screenshots
+
+### 1. Main Menu
+
+![Main Menu](screenshots/01-main-menu.png)
+
+### 2. Add and View Tasks
+
+![Add and View Tasks](screenshots/02-add-view-tasks.png)
+
+### 3. Update and Complete Tasks
+
+![Update and Complete Tasks](screenshots/03-update-complete-tasks.png)
+
+### 4. Remove Task
+
+![Remove Task](screenshots/04-remove-task.png)
 ## 📌 Current Limitations
 
 - Command-line interface only.
