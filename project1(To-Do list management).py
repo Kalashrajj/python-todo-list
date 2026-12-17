@@ -79,7 +79,7 @@ def complete_task():
 
 def main_menu():
     while True:
-        print("WHAT DO YOU WANT TO TO?")
+        print("WHAT DO YOU WANT TO DO?")
         print("1. Add Task\n 2. VIEW TASK\n 3. REMOVE TASK\n 4. UPDATE TASK\n 5. MARK TASK AS COMPLETED\n 6. EXIT")
         user_choice=int(input("enter that serial number which you want to do: "))
         if user_choice>=1 and user_choice<=6:
